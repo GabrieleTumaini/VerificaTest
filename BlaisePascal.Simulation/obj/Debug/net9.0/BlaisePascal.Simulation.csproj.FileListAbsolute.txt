@@ -1,0 +1,11 @@
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\bin\Debug\net9.0\BlaisePascal.Simulation.deps.json
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\bin\Debug\net9.0\BlaisePascal.Simulation.dll
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\bin\Debug\net9.0\BlaisePascal.Simulation.pdb
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\BlaisePascal.Simulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\BlaisePascal.Simulation.AssemblyInfoInputs.cache
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\BlaisePascal.Simulation.AssemblyInfo.cs
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\BlaisePascal.Simulation.csproj.CoreCompileInputs.cache
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\BlaisePascal.Simulation.dll
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\refint\BlaisePascal.Simulation.dll
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\BlaisePascal.Simulation.pdb
+C:\Users\gabriele.tumaini\Desktop\ProgettiInformatica\Simulation\BlaisePascal.Simulation\obj\Debug\net9.0\ref\BlaisePascal.Simulation.dll

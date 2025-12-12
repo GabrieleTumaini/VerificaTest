@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BlaisePascal.Simulation/1.0.0": {
+        "runtime": {
+          "BlaisePascal.Simulation.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BlaisePascal.Simulation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
